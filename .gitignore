@@ -1,0 +1,22 @@
+# Build artifacts & compiled binaries
+build/
+out/
+*.o
+*.obj
+*.res
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# CMake & IDE files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile.cmake
+.vs/
+.vscode/
+*.user
+*.suo
